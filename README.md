@@ -28,7 +28,7 @@ Unsupervised learning project that clusters text documents using K-Means, Hierar
 
 ```bash
 # 1. Clone the repo
-git clone https://github.com/your-username/document-clustering.git
+git clone https://github.com/ahmed-elsayid/document-clustering.git
 cd document-clustering
 
 # 2. Create a virtual environment
