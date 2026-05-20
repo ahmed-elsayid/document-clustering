@@ -1,0 +1,18 @@
+# Core ML & data
+numpy
+pandas
+scikit-learn
+scipy
+
+# NLP
+nltk
+sentence-transformers
+
+# Visualization
+matplotlib
+
+# Web app (optional)
+streamlit
+
+# Notebook (optional)
+jupyter
